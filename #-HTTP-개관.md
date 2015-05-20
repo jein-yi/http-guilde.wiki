@@ -61,6 +61,7 @@ http://www.joes-hardware.com/specials/saw-blade.gif
     * Scheme : http://
     * Address : www.nhnent.com
     * Resource Location : /doc/banner.jpg
+
 #### URN(통합 리소스 이름:Uniform Resource Name) 
 * 콘텐츠를 이루는 한 리소스에 대해, 그 리소스의 위치에 영향 받지 않는 유일무이한 이름 역할
 * urn:ietf:rfc:2141
